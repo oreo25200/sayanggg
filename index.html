@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untuk Sayangku ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+    <div id="bg-animation"></div>
+    
+    <div class="music-toggle" id="musicBtn">
+        <i class="fas fa-music"></i>
+    </div>
+
+    <audio id="bgMusic" loop>
+        <source src="musik/ssstik.io_1778227392471.mp3" type="audio/mpeg">
+    </audio>
+
+    <div id="app">
+        <!-- PAGE 1: LANDING -->
+        <div class="page active" id="page1">
+            <div class="glass-card">
+                <div class="heart-icon">❤️</div>
+                <h1 class="accent-font">Halo Sayang...</h1>
+                <p>Aku ada kejutan kecil buat kamu. <br> Klik tombol di bawah ya!</p>
+                <button class="btn" onclick="startSurprise()">Buka Kejutan</button>
+            </div>
+        </div>
+
+        <!-- PAGE 2: STORY -->
+        <div class="page" id="page2">
+            <div class="glass-card">
+                <h2>Our Journey</h2>
+                <p id="typewriter"></p>
+                <button class="btn" onclick="nextPage(3)">Lihat Foto Cantikmu</button>
+            </div>
+        </div>
+
+        <!-- PAGE 3: GALLERY -->
+        <div class="page" id="page3">
+            <div class="gallery-container">
+                <h2>Cantiknya Kamu ❤️</h2>
+                <div class="photo-display">
+                    <img id="main-photo" src="foto/WhatsApp Image 2026-05-07 at 15.53.56 - Copy.jpeg" alt="">
+                    <p id="photo-caption">Bidadari tercantikku...</p>
+                </div>
+                <div class="gallery-controls">
+                    <button class="btn-round" onclick="prevPhoto()"><i class="fas fa-chevron-left"></i></button>
+                    <span id="photo-index">1 / 13</span>
+                    <button class="btn-round" onclick="nextPhoto()"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <button class="btn" id="gallery-next" style="display:none;" onclick="nextPage(4)">Lanjut Sayang</button>
+            </div>
+        </div>
+
+        <!-- PAGE 4: PROMISE -->
+        <div class="page" id="page4">
+            <div class="glass-card">
+                <h2>Janji Kita</h2>
+                <div class="promise-box">
+                    <p>"Sayang, aku mau kita selalu terbuka satu sama lain. Jangan pernah ada yang disembunyikan ya, jangan pernah bohong sama aku. Aku mau kita saling percaya dan jujur dalam hal apapun."</p>
+                </div>
+                <div class="pinky-promise">🤙💖</div>
+                <button class="btn" onclick="nextPage(5)">Ada Pesan Lagi...</button>
+            </div>
+        </div>
+
+        <!-- PAGE 5: ASSURANCE 1 -->
+        <div class="page" id="page5">
+            <div class="glass-card">
+                <h2>Keyakinanku</h2>
+                <p>Sayang, aku mau kamu tahu kalau aku bener-bener serius sama kamu. Aku nggak akan pernah kepikiran buat ninggalin kamu. Bagiku, kamu adalah satu-satunya orang yang aku inginkan untuk menemani hari-hariku.</p>
+                <p>Tolong jangan pernah ragu sama perasaan aku ya. Aku sayang banget sama kamu, lebih dari yang bisa aku ucapkan. Aku akan selalu ada buat kamu.</p>
+                <button class="btn" onclick="nextPage(6)">Selanjutnya...</button>
+            </div>
+        </div>
+
+        <!-- PAGE 6: FUTURE PROMISE -->
+        <div class="page" id="page6">
+            <div class="glass-card">
+                <h2>Masa Depan Kita</h2>
+                <p>Aku membayangkan masa depan kita nanti, di mana kita masih bisa tertawa bareng kayak sekarang. Aku janji akan terus berjuang untuk hubungan kita, sesulit apapun rintangannya.</p>
+                <p>Karena bagiku, mempertahankan kamu adalah hal yang paling berharga. Aku ingin kamu jadi orang terakhir yang aku lihat sebelum aku tidur, dan orang pertama yang aku lihat saat aku bangun.</p>
+                <button class="btn" onclick="nextPage(7)">Masih Ada Lagi...</button>
+            </div>
+        </div>
+
+        <!-- PAGE 7: LOYALTY -->
+        <div class="page" id="page7">
+            <div class="glass-card">
+                <h2>Kesetiaanku</h2>
+                <p>Aku janji akan selalu jaga perasaan ini cuma buat kamu. Di mata aku, nggak ada cewe lain yang bisa gantiin posisi kamu. Kamu adalah rumah, tempat aku pulang dan merasa tenang.</p>
+                <p>Kita lewati semuanya bareng-bareng ya? Aku akan selalu ada di samping kamu, jadi pendukung nomor satu kamu sampai kapanpun.</p>
+                <button class="btn" onclick="nextPage(8)">Terakhir...</button>
+            </div>
+        </div>
+
+        <!-- PAGE 8: FINAL -->
+        <div class="page" id="page8">
+            <div class="glass-card">
+                <h1 class="accent-font large">I Love You!</h1>
+                <p>Makasih ya sudah jadi orang yang paling spesial di hidup aku. Aku sayang banget sama kamu!</p>
+                <button class="btn" onclick="location.reload()">Ulangi</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
